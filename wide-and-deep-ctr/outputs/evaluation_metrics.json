@@ -1,0 +1,132 @@
+{
+  "wide": {
+    "overall": {
+      "roc_auc": 0.788074409926868,
+      "pr_auc": 0.5534414283734324,
+      "logloss": 0.4016492962837219,
+      "calibration_ratio": 1.0234931456803713,
+      "pred_ctr": 0.20416894555091858,
+      "actual_ctr": 0.1994824747118325
+    },
+    "slices": {
+      "general": {
+        "roc_auc": 0.7603009374082688,
+        "pr_auc": 0.4750358365559586,
+        "logloss": 0.4070594608783722,
+        "calibration_ratio": 1.0408669177547516,
+        "pred_ctr": 0.19312657415866852,
+        "actual_ctr": 0.1855439642324888
+      },
+      "rare_rule": {
+        "roc_auc": 0.9318907697221336,
+        "pr_auc": 0.896468069146843,
+        "logloss": 0.30484285950660706,
+        "calibration_ratio": 0.8949957861758695,
+        "pred_ctr": 0.40175366401672363,
+        "actual_ctr": 0.4488888888888889
+      }
+    }
+  },
+  "deep": {
+    "overall": {
+      "roc_auc": 0.7866917508968224,
+      "pr_auc": 0.5527535501383,
+      "logloss": 0.40226948261260986,
+      "calibration_ratio": 1.0931218942486733,
+      "pred_ctr": 0.21805866062641144,
+      "actual_ctr": 0.1994824747118325
+    },
+    "slices": {
+      "general": {
+        "roc_auc": 0.760537320574358,
+        "pr_auc": 0.47597428675810904,
+        "logloss": 0.4069910943508148,
+        "calibration_ratio": 1.1091185441936355,
+        "pred_ctr": 0.20579025149345398,
+        "actual_ctr": 0.1855439642324888
+      },
+      "rare_rule": {
+        "roc_auc": 0.9339667837751517,
+        "pr_auc": 0.8910935818551714,
+        "logloss": 0.3177841603755951,
+        "calibration_ratio": 0.9748101603276659,
+        "pred_ctr": 0.43758144974708557,
+        "actual_ctr": 0.4488888888888889
+      }
+    }
+  },
+  "wide_and_deep": {
+    "overall": {
+      "roc_auc": 0.7882234182935145,
+      "pr_auc": 0.5501378238187146,
+      "logloss": 0.4008500874042511,
+      "calibration_ratio": 1.0140123359929278,
+      "pred_ctr": 0.20227769017219543,
+      "actual_ctr": 0.1994824747118325
+    },
+    "slices": {
+      "general": {
+        "roc_auc": 0.7620715657179904,
+        "pr_auc": 0.4803576175275558,
+        "logloss": 0.4047360420227051,
+        "calibration_ratio": 1.0428215189870582,
+        "pred_ctr": 0.19348923861980438,
+        "actual_ctr": 0.1855439642324888
+      },
+      "rare_rule": {
+        "roc_auc": 0.9520121366975408,
+        "pr_auc": 0.9357053802932568,
+        "logloss": 0.3313175141811371,
+        "calibration_ratio": 0.8009385501984322,
+        "pred_ctr": 0.3595324158668518,
+        "actual_ctr": 0.4488888888888889
+      }
+    }
+  },
+  "top_memorized_cross_features": {
+    "top_positive": [
+      {
+        "feature": "city_tier__x__time_bucket__x__app_category=Tier1|late_night|Finance",
+        "weight": 0.9261871576309204
+      },
+      {
+        "feature": "user_segment__x__app_category__x__ad_slot=gamer|Productivity|search_top",
+        "weight": 0.7864589095115662
+      },
+      {
+        "feature": "app_id__x__ad_slot=app_11|detail_rec",
+        "weight": 0.6831850409507751
+      },
+      {
+        "feature": "app_id__x__device_os=app_03|Android",
+        "weight": 0.3952745497226715
+      },
+      {
+        "feature": "app_id__x__ad_slot=app_07|search_top",
+        "weight": 0.3547300398349762
+      }
+    ],
+    "top_negative": [
+      {
+        "feature": "app_id__x__device_os=app_03|iOS",
+        "weight": -0.9005928635597229
+      },
+      {
+        "feature": "user_segment__x__app_id=traveler|app_06",
+        "weight": -0.7921435832977295
+      },
+      {
+        "feature": "user_segment__x__app_id=student|app_05",
+        "weight": -0.7070909142494202
+      },
+      {
+        "feature": "user_segment__x__app_id=student|app_14",
+        "weight": -0.6310056447982788
+      },
+      {
+        "feature": "user_segment__x__app_id=student|app_00",
+        "weight": -0.5810915231704712
+      }
+    ]
+  }
+}
