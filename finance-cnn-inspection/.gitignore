@@ -1,0 +1,5 @@
+# Large model weights are generated locally by run_all.py
+outputs/*.pt
+__pycache__/
+*.pyc
+tests/_tmp_cnn_data/
